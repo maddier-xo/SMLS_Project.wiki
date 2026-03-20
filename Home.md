@@ -34,20 +34,65 @@ The system provides the following features:
 <img width="471" height="926" alt="Screenshot 2026-03-20 022103" src="https://github.com/user-attachments/assets/7e8bd25b-2af1-4802-92a1-8948411ee682" />
 
 
+## Pseudocode
+
+````
+1. Main Program
+
+START
+
+CREATE Book objects
+CREATE Member object
+
+CALL member.login()
+
+DISPLAY options to user: Borrow book, Return book, Display book
+
+IF user selects Borrow book
+    CALL member.borrow_book(selected_book)
+
+IF user selects Return book
+    CALL member.return_book(selected_book)
+
+END
 
 
+ 2. Member.borrow_book(book)
+
+IF books_checked_out >= 5 THEN
+    DISPLAY "Borrow limit reached"
+    STOP
+
+IF book.status == "Available" THEN
+    CALL book.borrow_book()
+    INCREMENT books_checked_out
+ELSE
+    DISPLAY "Book already borrowed"
 
 
+3. Member.return_book(book)
+
+IF book.status == "Borrowed" THEN
+    CALL book.return_book()
+    DECREMENT books_checked_out
+ELSE
+    DISPLAY "Book was not borrowed"
 
 
+4. Book.borrow_book()
+
+IF status == "Available" THEN
+    SET status = "Borrowed"
+    DISPLAY "Book borrowed successfully"
+ELSE
+    DISPLAY "Book is not available"
 
 
+5. Book.return_book()
 
-
-
-
-
-
-
-
-
+IF status == "Borrowed" THEN
+   
+ SET status = "Available"
+    DISPLAY "Book returned successfully"
+ELSE
+    DISPLAY "Book was not borrowed"````
