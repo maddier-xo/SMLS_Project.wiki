@@ -4,8 +4,7 @@ Updated Ver!
 
 ## Requirements
 
-Functional Requirements
-The system provides the following features:
+Functional Requirements the system provides:
 
 - Users can log into the system.
 
