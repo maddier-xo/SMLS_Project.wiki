@@ -29,6 +29,10 @@ The system provides the following features:
 
 - Data should be securely encapsulated within classes.
 
+## Relationships:
+
+<img width="471" height="926" alt="Screenshot 2026-03-20 022103" src="https://github.com/user-attachments/assets/7e8bd25b-2af1-4802-92a1-8948411ee682" />
+
 
 
 
