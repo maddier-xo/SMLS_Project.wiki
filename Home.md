@@ -34,6 +34,12 @@ The system provides the following features:
 <img width="471" height="926" alt="Screenshot 2026-03-20 022103" src="https://github.com/user-attachments/assets/7e8bd25b-2af1-4802-92a1-8948411ee682" />
 
 
+## Testing
+
+<img width="524" height="240" alt="Screenshot 2026-03-20 025419" src="https://github.com/user-attachments/assets/eb99e64e-3620-4aeb-bb3a-41ec6767dff9" />
+
+
+
 ## Pseudocode
 
 ````
@@ -96,3 +102,5 @@ IF status == "Borrowed" THEN
     DISPLAY "Book returned successfully"
 ELSE
     DISPLAY "Book was not borrowed"````
+
+
