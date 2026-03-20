@@ -2,7 +2,7 @@ Updated Ver!
 
 # CW1 Smart Library Management System (SLMS)
 
-# 1. Requirements
+## Requirements
 
 Functional Requirements
 The system provides the following features:
@@ -28,3 +28,22 @@ The system provides the following features:
 - The system should be efficient in updating book status.
 
 - Data should be securely encapsulated within classes.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
